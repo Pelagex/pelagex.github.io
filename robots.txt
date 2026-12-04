@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pelagex.github.io/sitemap.xml
